@@ -1,0 +1,14 @@
+//
+//  main.cpp
+//  SE_lab_1
+//
+//  Created by Дмитрий Суворов on 09.02.2026.
+//
+
+#include <iostream>
+
+int main(int argc, const char * argv[]) {
+    // insert code here...
+    std::cout << "Hello, World!\n";
+    return EXIT_SUCCESS;
+}
